@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+*.csv
+*.json
+!package.json
+!package-lock.json
+receipts/
+private/
+.DS_Store
+.env*
