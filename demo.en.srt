@@ -1,0 +1,61 @@
+1
+00:00:00,000 --> 00:00:07,000
+All three draws pick a coupon user half the time.
+Which draw gives every person the same chance?
+
+2
+00:00:07,000 --> 00:00:16,000
+Start with fifty people per store. Half used a coupon.
+Both ways of averaging give the right answer.
+
+3
+00:00:16,000 --> 00:00:23,000
+The stores now have ten and ninety people. I still
+average the two store rates.
+
+4
+00:00:23,000 --> 00:00:31,000
+I use that rule twice more. It works for the store
+question but misses both questions about people.
+
+5
+00:00:31,000 --> 00:00:39,000
+Only twenty-six people used a coupon. Can we make
+fifty percent right without changing a single record?
+
+6
+00:00:39,000 --> 00:00:49,000
+Give each store five tickets. Draw a ticket, then a
+person at that store. Now the chance of picking a
+coupon user is fifty percent.
+
+7
+00:00:49,000 --> 00:00:55,000
+But a person at the smaller store is nine times as
+likely to be picked.
+
+8
+00:00:55,000 --> 00:01:03,000
+Give A one ticket and B nine. Each person has a one
+percent chance. We’re back to twenty-six percent.
+
+9
+00:01:03,000 --> 00:01:10,000
+Now count every student equally. Weights of twenty to
+sixty give an average of six minutes.
+
+10
+00:01:10,000 --> 00:01:16,000
+For delivery times, each center gets one vote. The
+average is four days.
+
+11
+00:01:16,000 --> 00:01:25,000
+Back to three stores. A two-eight-two split gives one
+ticket per five people. Each person has a one-in-sixty
+chance.
+
+12
+00:01:25,000 --> 00:01:30,000
+This is a sample run. Next, compare building the draw
+with reading the explanation.
