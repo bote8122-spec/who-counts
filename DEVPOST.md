@@ -1,39 +1,55 @@
 # Who Counts?
 
-Three draws give the same answer. Only one gives everyone equal odds.
+Explore weighted means with three draws. Each has a 50% chance of picking a coupon user. Only one gives everyone equal odds.
 
-- **Live web demo:** https://bote8122-spec.github.io/who-counts/
-- **Public repository:** https://github.com/bote8122-spec/who-counts
-- **Demo video (90 s, narrated):** https://youtu.be/6YlrShdtB84
+[Try the lesson](https://bote8122-spec.github.io/who-counts/) · [Watch the narrated demo (1:31)](https://youtu.be/6YlrShdtB84) · [GitHub](https://github.com/bote8122-spec/who-counts)
 
-## Why I chose this problem
+## What does 50% tell a teacher?
 
-I worked on a student project connecting people with local shops. That gave me a setting for a statistics question. If one store has an 80% coupon redemption rate and another has 20%, did half of all recipients use a coupon? The campaign numbers in this lesson are fictional.
+Coupon use is 80% at Store A and 20% at Store B. Did half of all recipients use a coupon?
 
-## When a correct answer hides the rule
+With 50 recipients per store, yes. Now suppose 8 of 10 at A and 18 of 90 at B used a coupon. Averaging the two rates still gives **50%**. Counting people gives **26%**.
 
-With 50 recipients at each store, two calculations give 50%. Now suppose 8 of 10 people redeemed at one store and 18 of 90 at the other. Only 26 of 100 people used a coupon. Can you make 50% right without changing those records?
+A teacher can’t tell which rule produced that first 50%. I based this fictional example on my work with local shops for a student project.
 
-## What the learner builds
+On a preliminary test in a [1981 study](https://srri.umass.edu/sites/srri/files/PollatsekLimaWell1981/index.pdf#page=5), 14 of 37 undergraduates correctly combined two GPAs covering different numbers of semesters. The most common wrong answer was the unweighted mean.
 
-A ticket picks a store. Then a person is drawn at random from that store. Giving each store five tickets makes 50% correct, but a person at the smaller store is nine times as likely to be picked. To give everyone equal odds, assign one ticket to the smaller store and nine to the larger one.
+## Same records, different draws
+
+Can you make 50% right without changing a single record? Split ten tickets between the stores. Draw a ticket at random, then pick a random recipient from that store.
+
+With five tickets each, the chance of picking a coupon user is **50%**. But a person at A is **nine times as likely** to be picked as someone at B.
+
+The tickets are the weights. Give A one ticket and B nine. Now each person has a 1% chance, and the chance of picking a coupon user drops to **26%**.
 
 ## Why all three options give 50%
 
-A learner can reach the target by moving tickets until the number looks right. The final challenge offers three draws that all give 50%. The learner has to choose a split and then explain why it gives every person the same chance.
+What if students just move tickets until they hit the target? I gave every option the same odds of picking a coupon user.
 
-## How it works
+Three stores have 10, 40 and 10 recipients. Their rates are 80%, 50% and 20%. How would you split 12 tickets to give each person a 1-in-60 chance?
 
-The React prototype records a number before asking for a method. If the evidence conflicts, the app leaves the pattern unclassified. Python checks all 91 ways to distribute twelve tickets across three stores, allowing zero tickets for a store. Seven give 50%. Only one gives equal odds to all 60 people.
+Try **4 / 4 / 4**, **2 / 8 / 2** or **5 / 2 / 5**. In all three, the first and last stores get equal weight. Their rates average to 50%, matching the middle store. To pass, students must lock in the right split and then select the correct reason.
 
-## Challenges
+## When the app holds back
 
-Two parts were harder than expected. First, the routing rules were delicate: when evidence conflicted, the app had to withhold classification instead of giving a learner a definitive diagnosis the data did not support. Second, a fair three-store draw is rarer than it looks. An exhaustive Python check of all 91 ways to split twelve tickets across the three stores found that seven give 50%, and only one of those seven gives all 60 people the same chance.
+The React lesson runs without a login. Students enter a number before seeing the methods. If the numbers and methods on two diagnostic questions point to the same rule, the app asks a third question.
 
-## What still needs testing
+Try entering **50** for the stores with 10 and 90 recipients. Select “I pooled all the people.” That method gives 26%. After the next question, the app says, “There is no clear pattern yet.”
 
-These are software checks. I have no learner results yet. I plan to compare building a draw with reading the same worked example. The primary outcome is getting both values and weights right on the first attempt in two new contexts. A second check follows 48 hours later. The full protocol is in study/STUDY.md (planned; not yet run). Software checks: 6 unit tests, 684 two-store tables, and all 91 three-store ticket splits (verify.py).
+## Software checks
+
+[Six JavaScript tests](https://github.com/bote8122-spec/who-counts/blob/main/test.mjs) passed. In [Python checks](https://github.com/bote8122-spec/who-counts/blob/main/verify.py), both rules agreed in 144 of 684 synthetic two-store cases. The opening example is one of them, so the app excludes it when identifying a pattern.
+
+Of all 91 ways to split 12 tickets among three stores, including zero-ticket allocations, seven give a 50% chance of picking a coupon user. The final question uses three of those seven. Only one gives everyone equal odds.
+
+## Will the idea transfer?
+
+**I haven’t run a student pilot yet.** My [study plan](https://github.com/bote8122-spec/who-counts/blob/main/study/STUDY.md) calls for randomly assigning 12–20 adults studying introductory statistics to build the draws or read matching worked examples.
+
+I’ll compare first-attempt pass rates across groups. A pass requires the correct value and weights on both new tasks, one about reading time and one about deliveries. I’ll include everyone assigned and report missing results. Two different tasks follow about 48 hours later.
+
+The two groups also differ in feedback and chances to retry. If the draw group does better on calculations alone, I’ll test asking students to enter their own weights.
 
 ## AI disclosure
 
-I used ChatGPT and Codex to review public projects, develop the lesson and evaluation plan, generate and test the code, and prepare the demo and this draft.
+I used ChatGPT and Codex to review public projects, design the lesson and evaluation plan, generate and test the code, and prepare the demo and this write-up.
