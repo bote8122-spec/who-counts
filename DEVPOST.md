@@ -4,6 +4,7 @@ Three draws give the same answer. Only one gives everyone equal odds.
 
 - **Live web demo:** https://bote8122-spec.github.io/who-counts/
 - **Public repository:** https://github.com/bote8122-spec/who-counts
+- **Demo video (90 s, narrated):** https://youtu.be/6YlrShdtB84
 
 ## Why I chose this problem
 
@@ -25,9 +26,13 @@ A learner can reach the target by moving tickets until the number looks right. T
 
 The React prototype records a number before asking for a method. If the evidence conflicts, the app leaves the pattern unclassified. Python checks all 91 ways to distribute twelve tickets across three stores, allowing zero tickets for a store. Seven give 50%. Only one gives equal odds to all 60 people.
 
+## Challenges
+
+Two parts were harder than expected. First, the routing rules were delicate: when evidence conflicted, the app had to withhold classification instead of giving a learner a definitive diagnosis the data did not support. Second, a fair three-store draw is rarer than it looks. An exhaustive Python check of all 91 ways to split twelve tickets across the three stores found that seven give 50%, and only one of those seven gives all 60 people the same chance.
+
 ## What still needs testing
 
-These are software checks. I have no learner results yet. I plan to compare building a draw with reading the same worked example. The primary outcome is getting both values and weights right on the first attempt in two new contexts. A second check follows 48 hours later.
+These are software checks. I have no learner results yet. I plan to compare building a draw with reading the same worked example. The primary outcome is getting both values and weights right on the first attempt in two new contexts. A second check follows 48 hours later. The full protocol is in study/STUDY.md (planned; not yet run). Software checks: 6 unit tests, 684 two-store tables, and all 91 three-store ticket splits (verify.py).
 
 ## AI disclosure
 

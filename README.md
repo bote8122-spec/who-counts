@@ -2,7 +2,7 @@
 
 Three draws give the same answer. Only one gives everyone equal odds.
 
-[Open the live web demo](https://bote8122-spec.github.io/who-counts/) · [Open the offline-ready lesson](index.html) · [GitHub repository](https://github.com/bote8122-spec/who-counts) · [Demo video](#demo-video) · [Read the project write-up](DEVPOST.md) · [Review the study plan](study/STUDY.md) · [English captions](demo.en.srt)
+[Open the live web demo](https://bote8122-spec.github.io/who-counts/) · [Open the offline-ready lesson](index.html) · [GitHub repository](https://github.com/bote8122-spec/who-counts) · [Demo video](https://youtu.be/6YlrShdtB84) · [Read the project write-up](DEVPOST.md) · [Review the study plan](study/STUDY.md) · [English captions](demo.en.srt)
 
 **Quick start** — Open the live web demo at [https://bote8122-spec.github.io/who-counts/](https://bote8122-spec.github.io/who-counts/), or download or unzip the folder and open `index.html` in a browser that runs JavaScript. No sign-in, server, build or API key is needed. A source viewer will show HTML instead of executing it. The demo is a static page served from this repository's `main` branch by GitHub Pages.
 
@@ -34,9 +34,9 @@ Open http://127.0.0.1:8000/ in your browser. The bundled file can also run offli
 
 ## Demo video
 
-The submitted demo (`Who_Counts_Demo_90s.mov`, kept outside this folder until it is uploaded) is a 90-second screen-recorded walkthrough of the English app: 1920×1080, H.264 (High, yuv420p), 24 fps, no audio track. Add the public video URL here once it is uploaded (for example to YouTube or Devpost).
+[Watch the demo on YouTube](https://youtu.be/6YlrShdtB84) — 1:31, 1080p, English narration over the screen-recorded walkthrough of the app. The source file is `Who_Counts_Demo_90s_narrated.mp4` (1920×1080 H.264 + AAC, 24 fps).
 
-The 12 cues in `demo.en.srt` match the 90-second timeline (00:00–01:30) and the script on page 14 of the design document. The video is intentionally silent: English captions and the key numbers are already burned into the frame, so it reads without sound. If a narration is added later, keep this silent file as the master and render a narrated copy; the script is 207 words (about 138 words per minute overall), and cues 1, 6, 7, 8 and 12 are the tight ones (for example 18 words in 7 s, 25 words in 10 s and 14 words in 5 s). Record or synthesise each cue separately and fit it to its window instead of speaking the whole script in one pass. For the web player, remux/export to MP4 (H.264 + AAC) or upload to a video host, since `.mov` is not reliably playable in every browser.
+The 12 cues in `demo.en.srt` match the 90-second timeline (00:00–01:30). A silent master with burned-in English captions also exists; the published video adds English narration to that recording.
 
 ## Reproduce the checks
 
